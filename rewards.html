@@ -1,61 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rewards - Cash4Thoughts</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f4ef">
+<title>Rewards | Cash4Thoughts</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
 </head>
 <body>
-    <header>
-        <button id="hamburger">☰</button>
-        <h1>Cash4Thoughts</h1>
-        <div class="profile">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFCzxivJXCZk0Kk8HsHujTO3Olx0ngytPrWw&s" alt="User Thumbnail">
-            <span>Guest</span>
-            <button id="login">Login</button>
-            <span class="currency"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9FTon4AeRyf-rDfKBpsRmfrWuHeUHFIYYaw&s" alt="Coin"> 0</span>
-        </div>
-    </header>
-    
-    <nav id="sidebar">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="offerwalls.html">Offerwalls</a></li>
-            <li><a href="rewards.html">Rewards</a></li>
-            <li><a href="about.html">About</a></li>
-        </ul>
-    </nav>
-    <main>
-        <h2>Rewards</h2>
-        <div class="reward-cards">
-            <div class="reward-card">
-                <img src="https://download.logo.wine/logo/PayPal/PayPal-Logo.wine.png" alt="PayPal">
-                <p>$5 PayPal Withdrawal</p>
-            </div>
-            <div class="reward-card">
-                <img src="https://static.vecteezy.com/system/resources/thumbnails/019/136/319/small_2x/amazon-logo-amazon-icon-free-free-vector.jpg" alt="Amazon">
-                <p>$10 Amazon Gift Card</p>
-            </div>
-            <!-- Add more rewards here -->
-        </div>
-    </main>
-    <footer>
-        <p>Developed by Muhammad Mohid Alam for UOPeople entrepreneurship course</p>
-    </footer>
-   
-
-
-    <script>
-
-        document.getElementById("hamburger").addEventListener("click", function() {
-                document.getElementById("sidebar").classList.toggle("show");
-            });
-        
-        document.getElementById("login").addEventListener("click", function() {
-                    alert("Login functionality coming soon!");
-                });
-    </script>
-
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h9a5 5 0 0 1 0 10h-3l-4 4v-4H5z"/><path d="M10 9h5"/></svg></span><span>Cash4Thoughts</span></a>
+<button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+<nav id="navigation" aria-label="Main navigation"><a href="index.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/></svg><span>Home</span></a><a href="offerwalls.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg><span>Offerwalls</span></a><a href="rewards.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="4" rx="1"/><path d="M5 13v8h14v-8M12 9v12M12 9C4 9 5 2 9 4c2 1 3 5 3 5Zm0 0c8 0 7-7 3-5-2 1-3 5-3 5Z"/></svg><span>Rewards</span></a><a href="about.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v1"/></svg><span>About</span></a></nav>
+<div class="account"><span class="balance" title="Guest balance"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 8h-4a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H9m3-10v12"/></svg> <span>0 <span class="unit">Ubucks</span></span></span><button class="login" type="button" aria-label="Log in"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg> <span>Log in</span></button></div>
+</div>
+</header>
+<main id="main" class="page"><div class="page-heading"><h1>Rewards</h1><p>Explore the reward options available in the Cash4Thoughts catalog.</p></div><div class="provider-grid detail-grid"><article class="detail-card"><span class="reward-symbol blue"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 6h17v14H3zM3 6l14-3v3m-1 7h4v4h-4z"/></svg></span><h2>PayPal</h2><p>$5 cash withdrawal</p><button class="outline-link" data-notice="Redemption is not available yet. Please check back later.">View reward <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></article><article class="detail-card"><span class="reward-symbol gold"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 7h18v4H3zM5 11v10h14V11M12 7v14M12 7c-7 0-7-5-4-5 3 0 4 5 4 5Zm0 0c7 0 7-5 4-5-3 0-4 5-4 5Z"/></svg></span><h2>Amazon</h2><p>$10 gift card</p><button class="outline-link" data-notice="Redemption is not available yet. Please check back later.">View reward <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></article><article class="detail-card"><span class="reward-symbol mint"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M7 7h10c3 0 4 4 5 10 0 3-3 3-5 0l-2-2H9l-2 2c-2 3-5 3-5 0 1-6 2-10 5-10zM7 10v4m-2-2h4m6 0h1m2-2h1"/></svg></span><h2>Xbox</h2><p>Gift card</p><button class="outline-link" data-notice="Redemption is not available yet. Please check back later.">View reward <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></article></div></main>
+<footer class="site-footer"><div><span class="footer-brand">Cash4Thoughts</span><span>Developed by Muhammad Mohid Alam UoPeople Entrepreneurship Course</span></div><a href="about.html">About the platform <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></footer>
+<dialog id="notice"><div class="dialog-content"><span class="dialog-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v1"/></svg></span><h2 id="notice-title">Coming soon</h2><p id="notice-text"></p><form method="dialog"><button class="primary" autofocus>Got it</button></form></div></dialog>
 </body>
 </html>

@@ -1,87 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cash4Thoughts - Home</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f4ef">
+<title>Home | Cash4Thoughts</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
 </head>
 <body>
-    <header>
-        <button id="hamburger">☰</button>
-        <h1>Cash4Thoughts</h1>
-        <div class="profile">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFCzxivJXCZk0Kk8HsHujTO3Olx0ngytPrWw&s" alt="User Thumbnail">
-            <span>Guest</span>
-            <button id="login">Login</button>
-            <span class="currency"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9FTon4AeRyf-rDfKBpsRmfrWuHeUHFIYYaw&s" alt="Coin"> 0</span>
-        </div>
-    </header>
-    
-    <nav id="sidebar">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="offerwalls.html">Offerwalls</a></li>
-            <li><a href="rewards.html">Rewards</a></li>
-            <li><a href="about.html">About</a></li>
-        </ul>
-    </nav>
-    
-    <main>
-        <aside id="social-links">
-                <h3>Follow us on social media:</h3>
-                <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook fa-2x"></i></a>
-                <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter fa-2x"></i></a>
-                <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram fa-2x"></i></a>
-        </aside>
-        
-        
-        <h2>Welcome, Guest!</h2>
-
-         <section class="survey-section"> 
-            <h3>Latest Surveys</h3>
-            <ul class="survey-list">
-                <li class="survey-card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9FTon4AeRyf-rDfKBpsRmfrWuHeUHFIYYaw&s" alt="Coin"> <a href=""> Pepsi Market Research   </a> <span> 50 Ubucks - 10 mins </span></li>
-                <li class="survey-card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9FTon4AeRyf-rDfKBpsRmfrWuHeUHFIYYaw&s" alt="Coin"> <a href=""> Lays Market Research   </a> <span> 75 Ubucks - 15 mins </span></li>
-                <li class="survey-card"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9FTon4AeRyf-rDfKBpsRmfrWuHeUHFIYYaw&s" alt="Coin"> <a href=""> Apple Customer Feedback   </a> <span> 100 Ubucks - 20 mins </span></li>
-                </ul>
-        </section>
-            
-        <section class="offerwalls-section"> 
-            <h3>Offerwalls</h3>
-            <ul class="offerwalls-list">
-                <li class="offerwall-card"> <a href="./offerwalls.html" > <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmxk07dQDtfzgMzCzcIbIDTZ0JxI0H4Xzv9Q&s" alt="Adcend"> Adcend </a></li>
-                <li class="offerwall-card"> <a href="./offerwalls.html"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSk2_QdbwSgnod3B3PG_W4vje3h4kkxTyau6w&s" alt="ayeTstudios"> ayeTstudios </a></li>
-                <li class="offerwall-card"> <a href="./offerwalls.html"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0YNPvBaqa200xAuu0u4QvZdgCNLNTJg2BnQ&s" alt="RevenueUniverse"> RevenueUniverse </a></li>
-            </ul>
-        </section>
-            
-        <section class="rewards-section"> 
-            <h3>Rewards</h3>
-            <ul class="rewards-list">
-                <li class="reward-card"> <a href="./rewards.html">  <img src="https://download.logo.wine/logo/PayPal/PayPal-Logo.wine.png" alt="PayPal"> PayPal Custom Withdrawal </a> </li>
-                <li class="reward-card"> <a href="./rewards.html"> <img src="https://static.vecteezy.com/system/resources/thumbnails/019/136/319/small_2x/amazon-logo-amazon-icon-free-free-vector.jpg" alt="Amazon"> Amazon Gift Card </a> </li>
-                <li class="reward-card"> <a href="./rewards.html"> <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWMzHppASe_7JNsMzDVC7_Y_YpdjnmBgG0Gw&s" alt="Xbox"> Xbox Gift Card </a></li>
-            </ul>
-        </section>
-        
-    </main>
-    
-    <footer>
-        <p>Developed by Muhammad Mohid Alam for UOPeople entrepreneurship course</p>
-    </footer>
-    
-    <script>
-
-document.getElementById("hamburger").addEventListener("click", function() {
-        document.getElementById("sidebar").classList.toggle("show");
-    });
-
-        document.getElementById("login").addEventListener("click", function() {
-            alert("Login functionality coming soon!");
-        });
-    </script>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="index.html"><span class="brand-mark"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h9a5 5 0 0 1 0 10h-3l-4 4v-4H5z"/><path d="M10 9h5"/></svg></span><span>Cash4Thoughts</span></a>
+<button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+<nav id="navigation" aria-label="Main navigation"><a href="index.html" aria-current="page"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7v10h-6v-6H9v6H3z"/></svg><span>Home</span></a><a href="offerwalls.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg><span>Offerwalls</span></a><a href="rewards.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="9" width="18" height="4" rx="1"/><path d="M5 13v8h14v-8M12 9v12M12 9C4 9 5 2 9 4c2 1 3 5 3 5Zm0 0c8 0 7-7 3-5-2 1-3 5-3 5Z"/></svg><span>Rewards</span></a><a href="about.html"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v1"/></svg><span>About</span></a></nav>
+<div class="account"><span class="balance" title="Guest balance"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 8h-4a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H9m3-10v12"/></svg> <span>0 <span class="unit">Ubucks</span></span></span><button class="login" type="button" aria-label="Log in"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></svg> <span>Log in</span></button></div>
+</div>
+</header>
+<main id="main" class="page">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-copy">
+<h1 id="hero-title">Your opinions have value</h1>
+<p>Share your thoughts, discover offers, and turn your time into rewards.</p>
+<a class="primary" href="#surveys">Explore surveys <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div>
+<img class="hero-art" src="hero-art.svg" alt="" aria-hidden="true">
+</section>
+<div class="dashboard-grid">
+<section id="surveys" class="panel surveys">
+<div class="section-head"><div><h2>Latest surveys</h2></div></div>
+<ul class="survey-list"><li class="survey-row"><span class="survey-icon coral"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M8 3h8v4l2 4v10H6V11l2-4zM8 7h8M6 14h12"/></svg></span><div class="survey-name"><h3>Pepsi Market Research</h3><p>Consumer research</p></div><span class="duration"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 10 min</span><span class="points"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 8h-4a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H9m3-10v12"/></svg> 50</span><button class="row-action" data-notice="Pepsi Market Research is a sample survey. Survey participation is not available yet." aria-label="View Pepsi Market Research"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></li><li class="survey-row"><span class="survey-icon gold"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M5 5h14l-2 15H7zM5 8h14M9 12h6"/></svg></span><div class="survey-name"><h3>Lay’s Market Research</h3><p>Food & lifestyle</p></div><span class="duration"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 15 min</span><span class="points"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 8h-4a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H9m3-10v12"/></svg> 75</span><button class="row-action" data-notice="Lay’s Market Research is a sample survey. Survey participation is not available yet." aria-label="View Lay’s Market Research"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></li><li class="survey-row"><span class="survey-icon violet"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><rect x="3" y="4" width="18" height="13"/><path d="M8 21h8m-4-4v4"/></svg></span><div class="survey-name"><h3>Apple Customer Feedback</h3><p>Technology</p></div><span class="duration"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 20 min</span><span class="points"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 8h-4a2 2 0 0 0 0 4h2a2 2 0 0 1 0 4H9m3-10v12"/></svg> 100</span><button class="row-action" data-notice="Apple Customer Feedback is a sample survey. Survey participation is not available yet." aria-label="View Apple Customer Feedback"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></button></li></ul>
+<p class="panel-note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v1"/></svg> Survey listings shown are examples.</p>
+</section>
+<section class="panel reward-panel">
+<div class="section-head"><div><h2>Rewards</h2></div></div>
+<p class="section-description">Explore ways to use your earnings.</p>
+<div class="reward-preview"><span class="reward-symbol blue"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 6h17v14H3zM3 6l14-3v3m-1 7h4v4h-4z"/></svg></span><span><strong>PayPal</strong><small>Cash withdrawal</small></span></div>
+<div class="reward-preview"><span class="reward-symbol gold"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M3 7h18v4H3zM5 11v10h14V11M12 7v14M12 7c-7 0-7-5-4-5 3 0 4 5 4 5Zm0 0c7 0 7-5 4-5-3 0-4 5-4 5Z"/></svg></span><span><strong>Amazon</strong><small>Gift card</small></span></div>
+<a class="outline-link" href="rewards.html">View rewards <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+</section>
+</div>
+<section class="providers-section"><div class="section-head"><div><h2>Offerwalls</h2></div><a class="text-link" href="offerwalls.html">View all <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div><div class="provider-grid"><a class="provider-card" href="offerwalls.html"><span class="provider-icon coral"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M4 19V5h7v7h9v7zM14 5h6v4"/></svg></span><span><strong>Adscend</strong><small>Offerwall provider</small></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="provider-card" href="offerwalls.html"><span class="provider-icon violet"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg></span><span><strong>ayeTstudios</strong><small>Offerwall provider</small></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="provider-card" href="offerwalls.html"><span class="provider-icon mint"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true"><path d="M4 20V4m0 16h17M8 15l4-5 4 2 5-7"/></svg></span><span><strong>RevenueUniverse</strong><small>Offerwall provider</small></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div></section></main>
+<footer class="site-footer"><div><span class="footer-brand">Cash4Thoughts</span><span>Developed by Muhammad Mohid Alam UoPeople Entrepreneurship Course</span></div><a href="about.html">About the platform <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></footer>
+<dialog id="notice"><div class="dialog-content"><span class="dialog-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v1"/></svg></span><h2 id="notice-title">Coming soon</h2><p id="notice-text"></p><form method="dialog"><button class="primary" autofocus>Got it</button></form></div></dialog>
 </body>
 </html>
